@@ -872,13 +872,12 @@ input[type=range]::-webkit-slider-thumb {
 }
 
 /* The new tab page becomes a quiet patch of sky */
-.theme-dark .workspace-leaf-content[data-type="empty"] .view-content,
-.theme-dark .empty-state {
+.theme-dark .workspace-leaf-content[data-type="empty"] .view-content {
   background-image:
-    radial-gradient(circle at 50% 46%, rgba(0, 0, 0, 1) 0 34px, transparent 35px),
-    radial-gradient(circle at 50% 46%, rgba(255, 238, 200, 0.55) 0 35px, transparent 36.5px),
-    radial-gradient(ellipse 140px 26px at 50% 46%, rgba(255, 190, 110, 0.35), transparent 70%),
-    radial-gradient(circle at 50% 46%, rgba(255, 150, 70, 0.14), transparent 180px),
+    radial-gradient(circle at 50% 22%, rgba(0, 0, 0, 1) 0 34px, transparent 35px),
+    radial-gradient(circle at 50% 22%, rgba(255, 238, 200, 0.55) 0 35px, transparent 36.5px),
+    radial-gradient(ellipse 140px 26px at 50% 22%, rgba(255, 190, 110, 0.35), transparent 70%),
+    radial-gradient(circle at 50% 22%, rgba(255, 150, 70, 0.14), transparent 180px),
     var(--lx-nebula),
     var(--lx-stars);
   background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 100% 100%, 420px 520px;
